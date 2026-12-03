@@ -22,7 +22,7 @@ public class SignUpService {
         this.passwordEncoder = passwordEncoder;
     }
 
-    public void SignUp(SignUp requestBody) {
+    public void signup(SignUp requestBody) {
 //        create User Entity object
        var user=requestBody.toEntity(passwordEncoder::encode);
 //     DB persistence of User information

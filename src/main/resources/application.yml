@@ -3,7 +3,7 @@ server:
 
 spring:
   thymeleaf:
-    prefix: classpath:templates
+    prefix: classpath:templates/
     suffix: .html
   datasource:
     url: jdbc:h2:mem:test
@@ -13,3 +13,11 @@ spring:
   h2:
     console:
       enabled: true
+
+  spring:
+    jpa:
+      show-sql: true
+
+logging:
+  level:
+    org.springframework.security: DEBUG

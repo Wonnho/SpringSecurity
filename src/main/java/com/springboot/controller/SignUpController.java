@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 public class SignUpController {
 
     @Autowired
-    SignUpService signUpService;
+    SignUpService signUpService ;
 
     @GetMapping("/signup")
     public String signUp() {
@@ -20,7 +20,7 @@ public class SignUpController {
 
     @PostMapping("/signup")
     public String signUp(SignUp requestbody) {
-        signupService.signup(requestbody);
+        signUpService.signup(requestbody);
         return "redirect:/login";
     }
 }

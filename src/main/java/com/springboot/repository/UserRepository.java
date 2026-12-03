@@ -1,5 +1,8 @@
 package com.springboot.repository;
 
-public interface UserRepository extends JpaRepository<User,Long>{
+import com.springboot.entity.UserEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<UserEntity,Long> {
 
 }
